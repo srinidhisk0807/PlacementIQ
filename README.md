@@ -171,3 +171,10 @@ For each activity record the prompt, Code0 suggestion, files changed, what you i
 
 ## Security and limitations
 This is an educational MVP. Use HTTPS, strong secrets, production MongoDB access controls, secure deployment configuration, backups and privacy/legal review before real student data is used. The demo seed data is fictional. Do not enter real student personal data into a public demo.
+## Application Screenshots
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/screenshots/Screenshot%202026-12-11%20214650.png)
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/screenshots/Screenshot%202026-12-11%20214730.png)

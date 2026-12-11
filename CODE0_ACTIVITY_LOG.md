@@ -10,19 +10,40 @@
 - Final outcome:
 - Screenshot: `docs/screenshots/code0-1.png`
 
-## Activity 2 — React dashboard component
-- Suggested prompt: "Review the student dashboard component for reusable components, loading states, responsive layout and accessibility. Suggest a small improvement."
-- Code0 response / changes:
-- Independent verification: Run frontend, inspect desktop/mobile widths, verify browser console and dashboard values.
-- Final outcome:
-- Screenshot: `docs/screenshots/code0-2.png`
+## Activity 2 — React dashboard component#
 
-## Activity 3 — API validation
-- Suggested prompt: "Review the student profile update endpoint and suggest validation for CGPA, backlogs and competency scores."
-- Code0 response / changes:
-- Independent verification: Send valid and invalid requests; confirm invalid input returns HTTP 400 and no invalid MongoDB update.
+- Suggested prompt: Review the student dashboard component for reusable components, loading states, responsive layout and accessibility. Suggest a small improvement.
+- CodeZero response / changes:
+  Suggested adding a spinner with role="status" and aria-live="polite" to improve loading feedback and accessibility.
+- Files inspected:
+  Student dashboard component in client/src/pages/.
+- Independent verification:
+  Checked the dashboard code for existing loading and error states.
 - Final outcome:
-- Screenshot: `docs/screenshots/code0-3.png`
+  Identified an accessibility improvement for loading feedback. No application code modified.
+## Activity 3 – Backend API and validation
+
+- **Suggested prompt:** Review the PlacementIQ backend API routes, input validation, error handling, authentication and authorization. Identify possible improvements without modifying files.
+
+- **CodeZero response / useful suggestions:**
+  - Reviewed Express API route structure and responsibilities.
+  - Identified missing Zod validation in admin routes.
+  - Identified missing validation for student search query parameters.
+  - Reviewed centralized error handling and JWT authentication.
+  - Recommended adding Zod validation to admin routes for roles, companies and placement drives.
+
+- **Files inspected:**
+  - `server/src/app.js`
+  - `server/src/server.js`
+  - `server/src/routes/auth.routes.js`
+  - `server/src/routes/student.routes.js`
+  - `server/src/routes/admin.routes.js`
+  - `server/src/middleware/auth.js`
+  - `server/src/middleware/error.js`
+
+- **Independent verification:** Reviewed the suggested file paths and checked the existing route and validation implementation.
+
+- **Final outcome:** Identified backend validation and error-handling improvements. No application code was modified.
 
 ## Activity 4 — MongoDB debugging
 - Suggested prompt: "Help diagnose a MongoDB connection or Mongoose query issue. Explain the likely cause before proposing a fix."
